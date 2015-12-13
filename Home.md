@@ -1,6 +1,6 @@
 #CouchBaseN1QL_Kanapes wiki!
 
-CouchBase N1QL Workbench clone for Windows that does more
+CouchBase N1QL Workbench clone for Windows
 
 
 ## Stable Versions
