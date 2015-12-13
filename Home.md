@@ -2,7 +2,6 @@
 
 CouchBase N1QL Workbench clone for Windows
 
-
-## Stable Versions
-None Available
+## Release Version
+None
 
